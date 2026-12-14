@@ -1,0 +1,25 @@
+{
+  "code": 200,
+  "data": {
+    "value": {
+      "version": "0.1.0",
+      "date": "2026-12-14",
+      "changeLog": {
+        "ch": {
+          "title": "Hox v0.1.0",
+          "content": [
+            "首个开源版本：基于 LobsterAI 的办公 Agent",
+            "免登录启动、品牌可换皮、官方更新通道已切换至本仓库"
+          ]
+        },
+        "en": {
+          "title": "Hox v0.1.0",
+          "content": [
+            "Initial open-source release based on LobsterAI",
+            "Login-free startup, rebrandable UI, updates now served from this repo"
+          ]
+        }
+      }
+    }
+  }
+}
